@@ -1,5 +1,5 @@
 # Ejercicio RA6 Diseño ER
-### Autores
+## Autores
 -Albar Astilleros Camacho
 
 -David García Sánchez
