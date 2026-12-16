@@ -45,3 +45,9 @@ erDiagram
         date fecha_publicacion
     }
 ```
+## Herramientas
+Para la realización de esta tarea hemos utilizado distintas herramientas como son:
+
+·Diccionario de W3School de HTML: https://www.w3schools.com/html/
+·Diccionario de W3School de CSS: https://www.w3schools.com/css/
+·Uso de la Inteligencia Artificial para resolver problemas de HTML, CSS y SQL.
