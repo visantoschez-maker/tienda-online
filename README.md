@@ -1,7 +1,9 @@
 # Diseño ER
 ## Autores
 -Albar Astilleros Camacho
--David García Sánchez 
+
+-David García Sánchez
+
 -Víctor Santos Sánchez
 ## Diagrama ER
 ```mermaid
