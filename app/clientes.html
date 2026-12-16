@@ -1,119 +1,86 @@
 
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Clientes | Tienda Online</title>
-
     <link rel="stylesheet" href="css/estilos.css">
     <script src="js/app.js" defer></script>
 </head>
-
 <body>
-
     <aside class="sidebar">
-
         <a class="brand" href="productos.html">
             TIENDA<span>ONLINE</span>
         </a>
-
         <p class="menu-label">GESTIÓN</p>
-
         <nav>
             <a href="productos.html">▦ Productos</a>
             <a class="active" href="clientes.html">♙ Clientes</a>
             <a href="pedidos.html">▤ Pedidos</a>
         </nav>
-
         <div class="sidebar-footer">
             Panel de administración
             <small>Prototipo académico</small>
         </div>
-
     </aside>
 
-
     <main class="main-content">
-
         <header class="topbar">
             <span>Administración / Clientes</span>
             <span class="user-chip">Administrador</span>
         </header>
 
-
         <section class="page-heading">
-
             <div>
                 <p class="eyebrow">CLIENTES</p>
                 <h1>Clientes</h1>
-
                 <p class="muted">
                     Consulta los clientes registrados en la tienda.
                 </p>
             </div>
-
             <button class="button button-primary"
                 type="button"
                 data-demo="añadir un cliente">
                 + Nuevo cliente
             </button>
-
         </section>
 
-
         <section class="stats-grid">
-
             <article class="stat-card">
                 <span class="stat-label">Clientes registrados</span>
                 <strong>2</strong>
                 <span class="stat-note">Datos de ejemplo</span>
             </article>
-
             <article class="stat-card">
                 <span class="stat-label">Pedidos realizados</span>
                 <strong>1</strong>
                 <span class="stat-note">Según los datos de ejemplo</span>
             </article>
-
             <article class="stat-card">
                 <span class="stat-label">Reseñas publicadas</span>
                 <strong>1</strong>
                 <span class="stat-note">Según los datos de ejemplo</span>
             </article>
-
         </section>
 
-
         <section class="panel">
-
             <div class="panel-heading">
-
                 <div>
                     <h2>Listado de clientes</h2>
-
                     <p class="muted">
                         Información básica de los compradores.
                     </p>
                 </div>
-
                 <div class="filters">
-
                     <input type="search"
                         placeholder="Buscar por nombre o ID..."
                         data-search="clients">
-
                 </div>
-
             </div>
 
-
             <div class="table-wrap">
-
                 <table data-table="clients">
-
                     <thead>
                         <tr>
                             <th>ID</th>
@@ -124,29 +91,22 @@
                             <th></th>
                         </tr>
                     </thead>
-
                     <tbody>
-
                         <tr>
-
                             <td>#1</td>
-
                             <td>
                                 <div class="person">
                                     <span class="avatar">A</span>
                                     <strong>Ana</strong>
                                 </div>
                             </td>
-
                             <td>1</td>
                             <td>1</td>
-
                             <td>
                                 <span class="status status-ok">
                                     Registrado
                                 </span>
                             </td>
-
                             <td>
                                 <button class="icon-button"
                                     type="button"
@@ -154,30 +114,22 @@
                                     •••
                                 </button>
                             </td>
-
                         </tr>
-
-
                         <tr>
-
                             <td>#2</td>
-
                             <td>
                                 <div class="person">
                                     <span class="avatar avatar-purple">L</span>
                                     <strong>Luis</strong>
                                 </div>
                             </td>
-
                             <td>0</td>
                             <td>0</td>
-
                             <td>
                                 <span class="status status-ok">
                                     Registrado
                                 </span>
                             </td>
-
                             <td>
                                 <button class="icon-button"
                                     type="button"
@@ -185,19 +137,11 @@
                                     •••
                                 </button>
                             </td>
-
                         </tr>
-
                     </tbody>
-
                 </table>
-
             </div>
-
-
         </section>
-
     </main>
-
 </body>
 </html>
