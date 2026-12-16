@@ -1,6 +1,13 @@
+# Diseño ER
+## Autores
+-Albar Astilleros Camacho
+-David García Sánchez 
+-Víctor Santos Sánchez
 ## Diagrama ER
-
-/*
+```mermaid
+---
+title: Esquema de la Tienda Online
+---
 erDiagram
     CATEGORIA ||--o{ PRODUCTOS : tiene
     CLIENTES ||--o{ RESENA : escribe
@@ -24,4 +31,4 @@ erDiagram
         string comentario
         date fecha_publicacion
     }
-*/
+```
