@@ -23,20 +23,38 @@ También se incorporan datos de ejemplo para comprobar el funcionamiento de la b
 title: Esquema de la Tienda Online
 ---
 erDiagram
+    CLIENTES ||--o{ PEDIDOS : realiza
+    PEDIDOS ||--|{ LINEAS_PEDIDO : contiene
+    PRODUCTOS ||--o{ LINEAS_PEDIDO : aparece
     CATEGORIA ||--o{ PRODUCTOS : tiene
     CLIENTES ||--o{ RESENA : escribe
     PRODUCTOS ||--o{ RESENA : recibe
-    CATEGORIA {
-        int id_categoria PK
-        string nombre
+
+    CLIENTES {
+        int id_cliente PK
     }
+
+    PEDIDOS {
+        int id_pedido PK
+        int id_cliente FK
+    }
+
+    LINEAS_PEDIDO {
+        int id_linea PK
+        int id_pedido FK
+        int id_producto FK
+    }
+
     PRODUCTOS {
         int id_producto PK
         int id_categoria FK
     }
-    CLIENTES {
-        int id_cliente PK
+
+    CATEGORIA {
+        int id_categoria PK
+        string nombre
     }
+
     RESENA {
         int id_resena PK
         int id_cliente FK
