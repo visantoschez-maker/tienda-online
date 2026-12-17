@@ -10,10 +10,11 @@ Este proyecto consiste en la ampliación de una base de datos de una tienda onli
 
 La base de datos contempla las entidades principales CLIENTES, PRODUCTOS, PEDIDOS y LINEAS_PEDIDO, encargadas de gestionar la información de los compradores, el catálogo de productos y las compras realizadas.
 
-Como ampliación del modelo inicial, se incorporan una nueva entidad:
+Como ampliación del modelo inicial, se incorporan dos nuevas entidades:
 
--RESENA: permite a los clientes publicar valoraciones sobre los productos mediante una puntuación del 1 al 5, un comentario opcional y una fecha de publicación. Se establece una restricción para impedir que un mismo cliente publique más de una reseña sobre un mismo producto.
+CATEGORIA: permite clasificar los productos en diferentes grupos, como periféricos, monitores o almacenamiento. Cada producto pertenece a una única categoría, mientras que una categoría puede contener varios productos.
 
+RESENA: permite a los clientes publicar valoraciones sobre los productos mediante una puntuación del 1 al 5, un comentario opcional y una fecha de publicación. Se establece una restricción para impedir que un mismo cliente publique más de una reseña sobre un mismo producto.
 También se incorporan datos de ejemplo para comprobar el funcionamiento de la base de datos y se desarrollan tres prototipos de interfaz utilizando HTML y CSS: un listado de productos, un listado de clientes y un listado de pedidos con sus correspondientes líneas de pedido.
 
 ## Diagrama ER
