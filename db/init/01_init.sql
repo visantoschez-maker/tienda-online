@@ -12,17 +12,17 @@ CREATE TABLE PRODUCTOS (
     id_producto INT AUTO_INCREMENT PRIMARY KEY,
     id_categoria INT NOT NULL, -- categor�a obligatoria
     nombre VARCHAR(100) NOT NULL,
-    FOREIGN KEY (id_categoria) REFERENCES CATEGORIA(id) ON DELETE RESTRICT -- no borrar si hay productos
+    FOREIGN KEY (id_categoria) REFERENCES CATEGORIA(id_categoria) ON DELETE RESTRICT -- no borrar si hay productos
 );
 
 CREATE TABLE PEDIDOS (
     id_pedido INT AUTO_INCREMENT PRIMARY KEY,
     id_cliente INT NOT NULL, -- cliente obligatorio
-    FOREIGN KEY (id_cliente) REFERENCES CLIENTES(id)
+    FOREIGN KEY (id_cliente) REFERENCES CLIENTES(id_cliente)
 );
 
 CREATE TABLE LINEAS_PEDIDO (
-    id_linea_pedidos PRIMARY KEY,
+    id_linea_pedidos INT AUTO_INCREMENT PRIMARY KEY,
     id_pedido INT NOT NULL,
     id_producto INT NOT NULL,
     cantidad INT NOT NULL CHECK (cantidad > 0), -- cantidad mayor que 0
@@ -30,7 +30,7 @@ CREATE TABLE LINEAS_PEDIDO (
     FOREIGN KEY (id_producto) REFERENCES PRODUCTOS(id_producto)
 );
 
--- Tabla Rese�a
+-- Tabla Resena
 
 CREATE TABLE RESENA (
     id_resena INT AUTO_INCREMENT PRIMARY KEY,
